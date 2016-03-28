@@ -1,6 +1,6 @@
 # Welcome to the SimpleBanner wiki!
 
-## Simple Banner widget.
+## Simple Banner widget for Android.
 - User can change the text in the widget.
 - User can change the size of the widget.
  - The default size is 3 x 1.
