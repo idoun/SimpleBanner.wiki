@@ -10,3 +10,5 @@
 1. Text color change function
 2. Text size change function
 3. Background color and style change function
+4. Each widget keeps its own text.
+5. Preview of widget in the edit activity.
