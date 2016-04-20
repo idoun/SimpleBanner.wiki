@@ -6,7 +6,7 @@
  - The default size is 3 x 1.
  - Min size is 2 x 1.
 - Each widget keeps its own text and font size.
-- Simple preview of widget in the editor.
+- Simple preview supported in the editor.
 
 ## To do
 1. Text color change function
